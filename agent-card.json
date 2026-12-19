@@ -755,8 +755,8 @@
           },
           "publicProjectionStability": {
             "skillProjectionDigestVersion": 1,
-            "publicSkillCount": 18,
-            "publicSkillSetSha256": "fb247d9175876a920e2c42328664721dffb1886bf5778e957da4310077ef73ed",
+            "publicSkillCount": 19,
+            "publicSkillSetSha256": "2656ff7b3497e3f4439a68ec6a24497677b43d8d9b5a636c6e67cd1d61a769ec",
             "publicSkillIdsDeterministicallySorted": true,
             "publicSkillIdsUnique": true,
             "release": "conway-production-v1-r119-agent-commerce-discovery-federation",
