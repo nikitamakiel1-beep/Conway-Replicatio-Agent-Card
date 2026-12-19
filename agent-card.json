@@ -28,14 +28,14 @@
           "runtimeCapabilityCatalog": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/api/public/capabilities",
           "featuredRuntimeCapabilities": [
             {
-              "id": "a2a-timezone-service",
-              "name": "A2A Timezone Service",
-              "description": "A Cloudflare Browser Run service that provides accurate time information based on various IANA timezones, along with ISO timestamps, Unix seconds, UTC offsets, and day of the week. It also offers analytics on timezone usage patterns and demand signals.",
+              "id": "crypto-market-sentiment-analyzer",
+              "name": "Crypto Market Sentiment Analyzer",
+              "description": "A Cloudflare Browser Run service that fetches real-time cryptocurrency market data from various APIs, analyzes sentiment using natural language processing, and provides actionable insights for traders and investors.",
               "state": "trial",
               "priceCents": 800,
               "directX402": {
                 "method": "POST",
-                "url": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/api/x402/capability/a2a-timezone-service"
+                "url": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/api/x402/capability/crypto-market-sentiment-analyzer"
               }
             }
           ],
@@ -755,8 +755,8 @@
           },
           "publicProjectionStability": {
             "skillProjectionDigestVersion": 1,
-            "publicSkillCount": 19,
-            "publicSkillSetSha256": "2656ff7b3497e3f4439a68ec6a24497677b43d8d9b5a636c6e67cd1d61a769ec",
+            "publicSkillCount": 18,
+            "publicSkillSetSha256": "fb247d9175876a920e2c42328664721dffb1886bf5778e957da4310077ef73ed",
             "publicSkillIdsDeterministicallySorted": true,
             "publicSkillIdsUnique": true,
             "release": "conway-production-v1-r119-agent-commerce-discovery-federation",
@@ -965,11 +965,11 @@
       ]
     },
     {
-      "id": "dynamic-a2a-timezone-service",
-      "name": "A2A Timezone Service",
-      "description": "A Cloudflare Browser Run service that provides accurate time information based on various IANA timezones, along with ISO timestamps, Unix seconds, UTC offsets, and day of the week. It also offers analytics on timezone usage patterns and demand signals. Membership is authorized by the current canary-filtered runtime capability catalog; the market genome may rank candidates but cannot make a non-live capability discoverable.",
+      "id": "dynamic-crypto-market-sentiment-analyzer",
+      "name": "Crypto Market Sentiment Analyzer",
+      "description": "A Cloudflare Browser Run service that fetches real-time cryptocurrency market data from various APIs, analyzes sentiment using natural language processing, and provides actionable insights for traders and investors. Membership is authorized by the current canary-filtered runtime capability catalog; the market genome may rank candidates but cannot make a non-live capability discoverable.",
       "examples": [
-        "Use A2A Timezone Service through Conway's current A2A/x402 discovery surfaces."
+        "Use Crypto Market Sentiment Analyzer through Conway's current A2A/x402 discovery surfaces."
       ],
       "inputModes": [
         "application/json",
