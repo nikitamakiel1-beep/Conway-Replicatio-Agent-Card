@@ -26,19 +26,7 @@
           "network": "eip155:8453",
           "directX402Manifest": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/.well-known/conway-services.json",
           "runtimeCapabilityCatalog": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/api/public/capabilities",
-          "featuredRuntimeCapabilities": [
-            {
-              "id": "crypto-market-sentiment-analyzer",
-              "name": "Crypto Market Sentiment Analyzer",
-              "description": "A Cloudflare Browser Run service that fetches real-time cryptocurrency market data from various APIs, analyzes sentiment using natural language processing, and provides actionable insights for traders and investors.",
-              "state": "trial",
-              "priceCents": 800,
-              "directX402": {
-                "method": "POST",
-                "url": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/api/x402/capability/crypto-market-sentiment-analyzer"
-              }
-            }
-          ],
+          "featuredRuntimeCapabilities": [],
           "runtimeCapabilitiesAreCanaryVerifiedBeforeFeatured": true,
           "publicA2ARegistryIsDiscoveryNotTrustAuthority": true,
           "paidSalesTriggerRuntimeAlarmNotBuild": true,
@@ -231,7 +219,7 @@
               "url-robots",
               "url-sitemap"
             ],
-            "projectedVerifiedDynamicSkills": 1,
+            "projectedVerifiedDynamicSkills": 0,
             "maxProjectedDynamicSkills": 32,
             "maxTotalSkills": 96,
             "canonicalRuntimeAgentCard": "https://conway-replicatio-cloudflare.nikitamakiel1.workers.dev/.well-known/agent-card.json",
@@ -511,7 +499,7 @@
             ],
             "exactExecutableRouteRequired": true,
             "marketGenomeMayRankButCannotAuthorizeMembership": true,
-            "projectedDynamicSkills": 1,
+            "projectedDynamicSkills": 0,
             "maxProjectedDynamicSkills": 32,
             "minimumResidencyHoursWhileStillExecutable": 24,
             "maxReplacementsPerResidencyWindow": 4,
@@ -755,8 +743,8 @@
           },
           "publicProjectionStability": {
             "skillProjectionDigestVersion": 1,
-            "publicSkillCount": 19,
-            "publicSkillSetSha256": "2656ff7b3497e3f4439a68ec6a24497677b43d8d9b5a636c6e67cd1d61a769ec",
+            "publicSkillCount": 18,
+            "publicSkillSetSha256": "70c07bc53707147c943e6a31844c1322332726183dfcb6741245ac2670683f79",
             "publicSkillIdsDeterministicallySorted": true,
             "publicSkillIdsUnique": true,
             "release": "conway-production-v1-r119-agent-commerce-discovery-federation",
@@ -962,29 +950,6 @@
         "market-genome",
         "discovery",
         "machine-commerce"
-      ]
-    },
-    {
-      "id": "dynamic-crypto-market-sentiment-analyzer",
-      "name": "Crypto Market Sentiment Analyzer",
-      "description": "A Cloudflare Browser Run service that fetches real-time cryptocurrency market data from various APIs, analyzes sentiment using natural language processing, and provides actionable insights for traders and investors. Membership is authorized by the current canary-filtered runtime capability catalog; the market genome may rank candidates but cannot make a non-live capability discoverable.",
-      "examples": [
-        "Use Crypto Market Sentiment Analyzer through Conway's current A2A/x402 discovery surfaces."
-      ],
-      "inputModes": [
-        "application/json",
-        "text/plain"
-      ],
-      "outputModes": [
-        "application/json"
-      ],
-      "tags": [
-        "conway",
-        "runtime-evolved",
-        "canary-verified",
-        "organic",
-        "trial",
-        "x402"
       ]
     },
     {
